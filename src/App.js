@@ -50,7 +50,7 @@ function App() {
      <div className="Cal-container">
 
       
-      <input placeholder="0" value={display} />
+      <input placeholder="00" value={display} />
       
 
       <div className="Operay">
